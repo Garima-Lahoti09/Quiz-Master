@@ -67,13 +67,6 @@ cd backend
 pip install -r requirements.txt
 uvicorn main:app --reload
 ```
-
-## Environment Variables
-
-Create a `.env` file in the appropriate backend directory and configure your Gemini API key.
-
-Never upload your API key to GitHub.
-
 ## Author
 
 Garima Lahoti
